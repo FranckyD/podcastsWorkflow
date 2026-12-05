@@ -4,7 +4,10 @@ contient l'un des mots-clés. Écrit le résultat dans feed.xml.
 
 Réglages : variables d'environnement (voir .github/workflows/filtrer.yml)
   SOURCE_URL  URL du flux d'origine
-  MOTS_CLES   mots-clés séparés par des virgules (majuscules/accents ignorés)
+  MOTS_CLES   mots-clés séparés par des virgules : le titre doit commencer
+              par l'un d'eux (majuscules/accents ignorés). Facultatif.
+  DUREE_MIN   durée minimale en minutes (ex. 15). Facultatif.
+              Il faut au moins MOTS_CLES ou DUREE_MIN.
   TITRE       titre du nouveau podcast (facultatif)
   SORTIE      fichier à écrire (défaut : feed.xml)
 """
@@ -33,14 +36,30 @@ def enregistrer_namespaces(donnees):
             pass
 
 
+def duree_en_secondes(item):
+    """Lit <itunes:duration> : '1:02:03', '45:10' ou '3600'. None si absent."""
+    for enfant in item:
+        if enfant.tag.split("}")[-1] == "duration" and enfant.text:
+            try:
+                parties = [float(x) for x in enfant.text.strip().split(":")]
+            except ValueError:
+                return None
+            total = 0
+            for x in parties:
+                total = total * 60 + x
+            return total
+    return None
+
+
 def main():
     source = os.environ.get("SOURCE_URL", "").strip()
     mots = [normaliser(m) for m in os.environ.get("MOTS_CLES", "").split(",") if m.strip()]
     titre = os.environ.get("TITRE", "").strip()
     sortie = os.environ.get("SORTIE", "feed.xml")
+    duree_min = float(os.environ.get("DUREE_MIN", "0").strip() or 0) * 60
 
-    if not source or not mots:
-        sys.exit("SOURCE_URL et MOTS_CLES doivent être renseignés.")
+    if not source or not (mots or duree_min):
+        sys.exit("SOURCE_URL et au moins MOTS_CLES ou DUREE_MIN doivent être renseignés.")
 
     if source.startswith("http"):
         req = urllib.request.Request(source, headers={"User-Agent": "flux-filtre/1.0"})
@@ -70,14 +89,18 @@ def main():
     gardes = 0
     for item in canal.findall("item"):
         t = normaliser(item.findtext("title"))
-        if any(t.startswith(m) for m in mots):
+        ok_titre = not mots or any(t.startswith(m) for m in mots)
+        d = duree_en_secondes(item)
+        # Durée inconnue : on garde l'épisode plutôt que de le perdre.
+        ok_duree = not duree_min or d is None or d >= duree_min
+        if ok_titre and ok_duree:
             gardes += 1
         else:
             canal.remove(item)
 
     if gardes == 0:
         # On n'écrase pas un bon flux par un flux vide (mot-clé changé, panne...).
-        sys.exit("Aucun épisode ne correspond : feed.xml n'est pas modifié.")
+        sys.exit("Aucun épisode ne correspond : {sortie} n'est pas modifié.")
 
     arbre.write(sortie, encoding="utf-8", xml_declaration=True)
     print(f"{gardes} épisode(s) gardé(s) -> {sortie}")
