@@ -1,0 +1,36 @@
+name: Mettre à jour le flux filtré
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures
+  workflow_dispatch:        # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  filtrer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Filtrer le flux
+        env:
+          # ⬇️ À REMPLACER par l'URL du flux Canard PC
+          SOURCE_URL: "https://canardpc.lepodcast.fr/rss"
+          # Mots-clés séparés par des virgules (majuscules, accents et "+" ignorés)
+          MOTS_CLES: "[ÉMISSION, CTRL TECHNIQUE"
+          TITRE: "Canard PC"
+        run: python filtrer.py
+
+      - name: Publier si le flux a changé
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add feed.xml
+          git diff --cached --quiet || git commit -m "Mise à jour du flux"
+          git push
