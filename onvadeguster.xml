@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcastRF="http://radiofrance.fr/Lancelot/Podcast#" version="2.0">
+  <channel>
+    <title>On va déguster _ filtré</title>
+    <link>https://www.radiofrance.fr</link>
+    <description>François-Régis Gaudry sort les crocs et et passe au grill toute l'actualité de la gastronomie. 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+    <language>fr</language>
+    <copyright>Radio France</copyright>
+    <lastBuildDate>Sat, 05 Dec 2026 11:17:20 +0100</lastBuildDate>
+    <generator>Radio France</generator>
+    <image>
+      <url>https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796465840200</url>
+      <title>On va déguster</title>
+      <link>https://www.radiofrance.fr</link>
+    </image>
+    <itunes:author>France Inter</itunes:author>
+    <itunes:category text="Arts">
+      <itunes:category text="Food" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796465840200" />
+    <itunes:owner>
+      <itunes:email>podcast@radiofrance.com</itunes:email>
+      <itunes:name>Radio France</itunes:name>
+    </itunes:owner>
+    <itunes:subtitle>On va déguster</itunes:subtitle>
+    <itunes:summary>François-Régis Gaudry sort les crocs et et passe au grill toute l'actualité de la gastronomie. 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+    <podcastRF:originStation>1</podcastRF:originStation>
+    <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>La pistache, de l'arbre à la cuisine</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-29-novembre-2026-5157821</link>
+      <description>durée : 01:01:18  - On va déguster - par : François-Régis Gaudry - On s’intéresse au destin fulgurant de ce petit fruit à coque. On vous raconte et on cuisine ce nouvel or vert.   - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-29-novembre-2026-5157821?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/2094cff9-ab6b-4d7e-bd68-e507f08d2460/23135-29.11.2026-ITEMA_24771877-2026F15924S0333-NET_MFI_A429CBAA-7116-4137-9651-A19FF5E731D4-27-d7f5a73a6327a4765e83144c50165edd.m4a" length="58848000" type="audio/x-m4a" />
+      <guid isPermaLink="false">ee24096d-061f-4404-92dd-b41b19794fda</guid>
+      <pubDate>Sun, 29 Nov 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0333</podcastRF:magnetothequeID>
+      <itunes:title>La pistache, de l'arbre à la cuisine</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>la, pistache, de, arbre, la, cuisine</itunes:keywords>
+      <itunes:subtitle>La pistache, de l'arbre à la cuisine</itunes:subtitle>
+      <itunes:summary>durée : 01:01:18  - On va déguster - par : François-Régis Gaudry - On s’intéresse au destin fulgurant de ce petit fruit à coque. On vous raconte et on cuisine ce nouvel or vert.   - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-29-novembre-2026-5157821?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>01:01:18</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>La Renaissance à table</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-22-novembre-2026-9903507</link>
+      <description>durée : 00:58:52  - On va déguster - par : François-Régis Gaudry - Entre l’arrivée du sucre, du beurre et de nouveaux légumes, comment la gastronomie a fait sa révolution au XVIe siècle, dans la France flamboyante de François 1er et de Henri II. On vous raconte et on cuisine la Renaissance.
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-22-novembre-2026-9903507?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/83c76036-3728-42e6-adce-8f1d384f844e/26847-22.11.2026-ITEMA_24762464-2026F15924S0326-NET_MFI_6A64B5D6-DA6A-482A-9001-DBDC05F1E149-27-0dc909bbbd875fc469da211f80017727.m4a" length="56512000" type="audio/x-m4a" />
+      <guid isPermaLink="false">655b779d-7c8c-4b40-ba49-36fc17d6ded2</guid>
+      <pubDate>Sun, 22 Nov 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0326</podcastRF:magnetothequeID>
+      <itunes:title>La Renaissance à table</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>la, renaissance, table</itunes:keywords>
+      <itunes:subtitle>La Renaissance à table</itunes:subtitle>
+      <itunes:summary>durée : 00:58:52  - On va déguster - par : François-Régis Gaudry - Entre l’arrivée du sucre, du beurre et de nouveaux légumes, comment la gastronomie a fait sa révolution au XVIe siècle, dans la France flamboyante de François 1er et de Henri II. On vous raconte et on cuisine la Renaissance.
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-22-novembre-2026-9903507?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:58:52</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>Le goût de l'Afghanistan</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-15-novembre-2026-8882904</link>
+      <description>durée : 00:57:27  - On va déguster - par : François-Régis Gaudry - C’est un pays meurtri par les guerres et le régime des talibans mais c’est aussi une cuisine parfumée et métissée qu’entretiennent les exilés. Voyage au cœur des saveurs afghanes avec notre invité Sadia Hessabi.
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-15-novembre-2026-8882904?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/9a2b1d65-120f-4b97-ab6b-63affea4a9c0/26847-15.11.2026-ITEMA_24752957-2026F15924S0319-NET_MFI_24BF3B64-3213-4679-B30D-27FE8E875770-27-16d773f21dbf610065eb9595849134f9.m4a" length="55152000" type="audio/x-m4a" />
+      <guid isPermaLink="false">b2ce8659-5679-469b-af13-91f4b7ebac11</guid>
+      <pubDate>Sun, 15 Nov 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0319</podcastRF:magnetothequeID>
+      <itunes:title>Le goût de l'Afghanistan</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>le, goût, de, afghanistan</itunes:keywords>
+      <itunes:subtitle>Le goût de l'Afghanistan</itunes:subtitle>
+      <itunes:summary>durée : 00:57:27  - On va déguster - par : François-Régis Gaudry - C’est un pays meurtri par les guerres et le régime des talibans mais c’est aussi une cuisine parfumée et métissée qu’entretiennent les exilés. Voyage au cœur des saveurs afghanes avec notre invité Sadia Hessabi.
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-15-novembre-2026-8882904?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:57:27</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>On va déguster dresse le couvert à la Foire de Dijon </title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-08-novembre-2026-1864461</link>
+      <description>durée : 01:00:49  - On va déguster - par : François-Régis Gaudry -  On célèbre la cusine bourguignonne, depuis la foire internationale et gastronomique de Dijon. Au menu : Cassis, miel, pain d’épices et cuisine contemporaine.  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-08-novembre-2026-1864461?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/a45a13a2-d139-4b6a-b2b1-95b3e4be8757/26847-08.11.2026-ITEMA_24743681-2026F15924S0312-NET_MFI_DDD109CB-FF50-420A-8B2B-024EB71ADBD2-27-3bd84ec62fac29ac4b88ca6331e22221.m4a" length="58384000" type="audio/x-m4a" />
+      <guid isPermaLink="false">6ba22c5e-034e-4902-a0d2-f3c2d2d99ce0</guid>
+      <pubDate>Sun, 08 Nov 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0312</podcastRF:magnetothequeID>
+      <itunes:title>On va déguster dresse le couvert à la Foire de Dijon </itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>on, va, déguster, dresse, le, couvert, la, foire, de, dijon</itunes:keywords>
+      <itunes:subtitle>On va déguster dresse le couvert à la Foire de Dijon </itunes:subtitle>
+      <itunes:summary>durée : 01:00:49  - On va déguster - par : François-Régis Gaudry -  On célèbre la cusine bourguignonne, depuis la foire internationale et gastronomique de Dijon. Au menu : Cassis, miel, pain d’épices et cuisine contemporaine.  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-08-novembre-2026-1864461?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>01:00:49</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>Des mets et des mots </title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-01-novembre-2026-8193400</link>
+      <description>durée : 00:57:51  - On va déguster - par : François-Régis Gaudry - Mathias Enard, écrivain et Stéphane Reynaud, cuisinier, signent un livre singulier, hybride, à la croisée de la cuisine et de la littérature :  J’ai bien mangé, j’ai bien lu,   - équipe : Fabrice Rivaud, Matthias Volant 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-01-novembre-2026-8193400?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/9f2023cd-e2e3-4100-9ab5-ba380d1f6fce/26847-01.11.2026-ITEMA_24734270-2026F15924S0305-NET_MFI_45D89EC9-8A98-4987-A016-75C5467524DF-27-f8afa1820516a4c3b3fa836532afa9a2.m4a" length="55536000" type="audio/x-m4a" />
+      <guid isPermaLink="false">b1fd59da-b352-4a83-8140-352a109bb45c</guid>
+      <pubDate>Sun, 01 Nov 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0305</podcastRF:magnetothequeID>
+      <itunes:title>Des mets et des mots </itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>des, mets, et, des, mots</itunes:keywords>
+      <itunes:subtitle>Des mets et des mots </itunes:subtitle>
+      <itunes:summary>durée : 00:57:51  - On va déguster - par : François-Régis Gaudry - Mathias Enard, écrivain et Stéphane Reynaud, cuisinier, signent un livre singulier, hybride, à la croisée de la cuisine et de la littérature :  J’ai bien mangé, j’ai bien lu,   - équipe : Fabrice Rivaud, Matthias Volant 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-01-novembre-2026-8193400?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:57:51</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>Maniaque de manioc</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-25-octobre-2026-1829820</link>
+      <description>durée : 00:55:08  - On va déguster - par : François-Régis Gaudry - Le manioc, ingrédient méconnu en Europe mais tant cuisiné ailleurs, de l'Amérique du Sud à l'Asie, se décline dans une multitude de saveurs et textures : sucré, salé, épicé, en purée, en sauce... Retour aux racines d'un des aliments les plus consommés au monde.  - équipe : Fabrice Rivaud, Noé Brabant, Lola Costantini - invités : Leandro Varison Auteur 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-25-octobre-2026-1829820?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/c7de99f4-3a2e-40ef-8b59-fddab6af82b6/26847-25.10.2026-ITEMA_24725372-2026F15924S0298-NET_MFI_D993A97D-27E4-4BAD-B676-D2087AEB26C2-27-578e8c81d0ad13bb357dfd0c0684a05a.m4a" length="52928000" type="audio/x-m4a" />
+      <guid isPermaLink="false">51bb43a5-200d-40a8-b50c-02976a51d370</guid>
+      <pubDate>Sun, 25 Oct 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0298</podcastRF:magnetothequeID>
+      <itunes:title>Maniaque de manioc</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>maniaque, de, manioc</itunes:keywords>
+      <itunes:subtitle>Maniaque de manioc</itunes:subtitle>
+      <itunes:summary>durée : 00:55:08  - On va déguster - par : François-Régis Gaudry - Le manioc, ingrédient méconnu en Europe mais tant cuisiné ailleurs, de l'Amérique du Sud à l'Asie, se décline dans une multitude de saveurs et textures : sucré, salé, épicé, en purée, en sauce... Retour aux racines d'un des aliments les plus consommés au monde.  - équipe : Fabrice Rivaud, Noé Brabant, Lola Costantini - invités : Leandro Varison Auteur 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-25-octobre-2026-1829820?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:55:08</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>Saveurs pralinées</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-18-octobre-2026-1259089</link>
+      <description>durée : 00:57:12  - On va déguster - par : François-Régis Gaudry - C’est l’histoire d’une pâte aux amandes et noisettes caramélisées devenue la drogue dure des becs sucrés. Quelles sont ses origines historiques ? Comment on le fabrique et on l’utiliser à la maison ? Secrets et recettes avec le chef pâtissier Brendon Dehan et notre historien Loïc Bienassis.  - équipe : Fabrice Rivaud, Lauranne Thomas 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-18-octobre-2026-1259089?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/5bd85623-9746-4e89-a8f1-a36bffb41d94/26847-18.10.2026-ITEMA_24716205-2026F15924S0291-NET_MFI_39B4C619-A124-4AA1-8E40-0D2C43EA08DD-27-ba1a7a0ff97f54363b32174cf4dae70a.m4a" length="54912000" type="audio/x-m4a" />
+      <guid isPermaLink="false">5ae4ce14-5d7c-4892-9988-3b3d52b98a26</guid>
+      <pubDate>Sun, 18 Oct 2026 11:04:40 +0200</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0291</podcastRF:magnetothequeID>
+      <itunes:title>Saveurs pralinées</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>saveurs, pralinées</itunes:keywords>
+      <itunes:subtitle>Saveurs pralinées</itunes:subtitle>
+      <itunes:summary>durée : 00:57:12  - On va déguster - par : François-Régis Gaudry - C’est l’histoire d’une pâte aux amandes et noisettes caramélisées devenue la drogue dure des becs sucrés. Quelles sont ses origines historiques ? Comment on le fabrique et on l’utiliser à la maison ? Secrets et recettes avec le chef pâtissier Brendon Dehan et notre historien Loïc Bienassis.  - équipe : Fabrice Rivaud, Lauranne Thomas 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-18-octobre-2026-1259089?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:57:12</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554</link>
+      <description>durée : 00:55:02  - On va déguster - par : François-Régis Gaudry - Chaque automne, Uzès devient le cœur battant de la gastronomie avec le festival Saveurs &amp; Savoirs. C'est  l’occasion de mettre à l’honneur les grandes signatures de la cuisine, mais aussi les talents locaux et leurs savoir-faire,   - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/b4fd80f4-ebb0-4284-85d4-a8b85816dd29/26847-11.10.2026-ITEMA_24707024-2026F15924S0284-NET_MFI_FCC5794E-1A04-49E7-B6CC-479F77AE94C8-27-8951d4c1289710a6e9ffede9721546f2.m4a" length="52832000" type="audio/x-m4a" />
+      <guid isPermaLink="false">3b1210bd-5926-42ae-b3ae-d2a24b387588</guid>
+      <pubDate>Sun, 11 Oct 2026 11:04:40 +0200</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0284</podcastRF:magnetothequeID>
+      <itunes:title>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>on, va, déguster, en, direct, de, la, quatrième, édition, du, festival, saveurs, savoirs, uzès</itunes:keywords>
+      <itunes:subtitle>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</itunes:subtitle>
+      <itunes:summary>durée : 00:55:02  - On va déguster - par : François-Régis Gaudry - Chaque automne, Uzès devient le cœur battant de la gastronomie avec le festival Saveurs &amp; Savoirs. C'est  l’occasion de mettre à l’honneur les grandes signatures de la cuisine, mais aussi les talents locaux et leurs savoir-faire,   - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:55:02</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    <item>
+      <title>Les chef(fes) passent à table  : La masterclass de Maxime Frédéric  </title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920</link>
+      <description>durée : 00:54:13  - On va déguster - par : François-Régis Gaudry - De la ferme normande de ses grands-parents aux cuisines des plus grands palaces parisiens, rencontre avec un des meilleurs chefs pâtissiers de sa génération  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/ad16e837-32a1-46c0-b249-73672aff381a/26847-04.10.2026-ITEMA_24697859-2026F15924S0277-NET_MFI_B51F0C0C-F93E-40B8-8E20-9821E1DBC06A-27-e3b7ddcc893aa4e0d6feccc7f6038197.m4a" length="52048000" type="audio/x-m4a" />
+      <guid isPermaLink="false">4ebad33f-a9f2-4637-91ad-154ccadf9214</guid>
+      <pubDate>Sun, 04 Oct 2026 11:04:40 +0200</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0277</podcastRF:magnetothequeID>
+      <itunes:title>Les chef(fes) passent à table  : La masterclass de Maxime Frédéric  </itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>la, masterclass, de, maxime, frédéric</itunes:keywords>
+      <itunes:subtitle>La masterclass de Maxime Frédéric  </itunes:subtitle>
+      <itunes:summary>durée : 00:54:13  - On va déguster - par : François-Régis Gaudry - De la ferme normande de ses grands-parents aux cuisines des plus grands palaces parisiens, rencontre avec un des meilleurs chefs pâtissiers de sa génération  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:54:13</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/rf-cruiser-embed-production/2026/10/eb95c182-da23-47d2-ae12-f5488da2a27f/1400x1400_sc_sc-les-chef-fes-passent-a-table.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
+    </channel>
+</rss>
