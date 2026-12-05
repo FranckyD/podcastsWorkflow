@@ -11,6 +11,8 @@ permissions:
 jobs:
   filtrer:
     runs-on: ubuntu-latest
+    env:
+      SORTIE: "canardpc.xml"
     steps:
       - name: Récupérer le dépôt
         run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
@@ -30,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add feed_canardpc.xml
+          git add "$SORTIE"
           git diff --cached --quiet || git commit -m "Mise à jour du flux"
           git push
