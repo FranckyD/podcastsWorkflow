@@ -70,7 +70,7 @@ def main():
     gardes = 0
     for item in canal.findall("item"):
         t = normaliser(item.findtext("title"))
-        if any(m in t for m in mots):
+        if any(t.startswith(m) for m in mots):
             gardes += 1
         else:
             canal.remove(item)
