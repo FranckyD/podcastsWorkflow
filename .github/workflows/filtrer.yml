@@ -12,7 +12,8 @@ jobs:
   filtrer:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Récupérer le dépôt
+        run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
 
       - uses: actions/setup-python@v5
         with:
@@ -20,9 +21,7 @@ jobs:
 
       - name: Filtrer le flux
         env:
-          # ⬇️ À REMPLACER par l'URL du flux Canard PC
           SOURCE_URL: "https://canardpc.lepodcast.fr/rss"
-          # Mots-clés séparés par des virgules (majuscules, accents et "+" ignorés)
           MOTS_CLES: "emission, ctrl technique"
           TITRE: "Canard PC - filtré"
         run: python filtrer.py
