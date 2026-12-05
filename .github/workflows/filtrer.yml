@@ -24,7 +24,7 @@ jobs:
           SOURCE_URL: "https://canardpc.lepodcast.fr/rss"
           # Mots-clés séparés par des virgules (majuscules, accents et "+" ignorés)
           MOTS_CLES: "emission, ctrl technique"
-          TITRE: "Canard PC"
+          TITRE: "Canard PC - filtré"
         run: python filtrer.py
 
       - name: Publier si le flux a changé
