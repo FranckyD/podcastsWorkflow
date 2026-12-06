@@ -8,10 +8,10 @@
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
     <language>fr</language>
     <copyright>Radio France</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 22:01:39 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:34:51 +0100</lastBuildDate>
     <generator>Radio France</generator>
     <image>
-      <url>https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796504499440</url>
+      <url>https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796556891469</url>
       <title>On va déguster</title>
       <link>https://www.radiofrance.fr</link>
     </image>
@@ -20,7 +20,7 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
       <itunes:category text="Food" />
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
-    <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796504499440" />
+    <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1796556891469" />
     <itunes:owner>
       <itunes:email>podcast@radiofrance.com</itunes:email>
       <itunes:name>Radio France</itunes:name>
@@ -31,6 +31,32 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
     <podcastRF:originStation>1</podcastRF:originStation>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Le match de recettes  bon marché </title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-06-decembre-2026-6023800</link>
+      <description>durée : 00:55:35  - On va déguster - par : François-Régis Gaudry - Du très bon et du très simple à préparer avec deux personnalités influentes de la scène gastronomique : Whoogy’s et Alice Tuyet !
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-06-decembre-2026-6023800?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/7055236f-158f-4d5e-9017-878be2d1f6b2/26847-06.12.2026-ITEMA_24781416-2026F15924S0340-NET_MFI_9EA5F62C-5A6C-4742-9E17-FB7D6BA02FBB-27-e2ae7faa4c335bec38dd2fcfd34cf216.m4a" length="53360000" type="audio/x-m4a" />
+      <guid isPermaLink="false">e2a4efca-e8b4-4cd4-b3bd-b6d4f15cffba</guid>
+      <pubDate>Sun, 06 Dec 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0340</podcastRF:magnetothequeID>
+      <itunes:title>Le match de recettes  bon marché </itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>le, match, de, recettes, bon, marché</itunes:keywords>
+      <itunes:subtitle>Le match de recettes  bon marché </itunes:subtitle>
+      <itunes:summary>durée : 00:55:35  - On va déguster - par : François-Régis Gaudry - Du très bon et du très simple à préparer avec deux personnalités influentes de la scène gastronomique : Whoogy’s et Alice Tuyet !
+  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-06-decembre-2026-6023800?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:55:35</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
     <item>
       <title>La pistache, de l'arbre à la cuisine</title>
       <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-29-novembre-2026-5157821</link>
@@ -225,30 +251,6 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
       <itunes:duration>00:55:02</itunes:duration>
       <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
-      <googleplay:block>yes</googleplay:block>
-    </item>
-    <item>
-      <title>Les chef(fes) passent à table  : La masterclass de Maxime Frédéric  </title>
-      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920</link>
-      <description>durée : 00:54:13  - On va déguster - par : François-Régis Gaudry - De la ferme normande de ses grands-parents aux cuisines des plus grands palaces parisiens, rencontre avec un des meilleurs chefs pâtissiers de sa génération  - équipe : Fabrice Rivaud, Lola Costantini 
-
-Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
-      <author>podcast@radiofrance.com (Radio France)</author>
-      <category>Arts Food</category>
-      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/ad16e837-32a1-46c0-b249-73672aff381a/26847-04.10.2026-ITEMA_24697859-2026F15924S0277-NET_MFI_B51F0C0C-F93E-40B8-8E20-9821E1DBC06A-27-e3b7ddcc893aa4e0d6feccc7f6038197.m4a" length="52048000" type="audio/x-m4a" />
-      <guid isPermaLink="false">4ebad33f-a9f2-4637-91ad-154ccadf9214</guid>
-      <pubDate>Sun, 04 Oct 2026 11:04:40 +0200</pubDate>
-      <podcastRF:magnetothequeID>2026F15924S0277</podcastRF:magnetothequeID>
-      <itunes:title>Les chef(fes) passent à table  : La masterclass de Maxime Frédéric  </itunes:title>
-      <itunes:author>François-Régis Gaudry</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:keywords>la, masterclass, de, maxime, frédéric</itunes:keywords>
-      <itunes:subtitle>La masterclass de Maxime Frédéric  </itunes:subtitle>
-      <itunes:summary>durée : 00:54:13  - On va déguster - par : François-Régis Gaudry - De la ferme normande de ses grands-parents aux cuisines des plus grands palaces parisiens, rencontre avec un des meilleurs chefs pâtissiers de sa génération  - équipe : Fabrice Rivaud, Lola Costantini 
-
-Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-04-octobre-2026-6515920?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
-      <itunes:duration>00:54:13</itunes:duration>
-      <itunes:image href="https://www.radiofrance.fr/s3/rf-cruiser-embed-production/2026/10/eb95c182-da23-47d2-ae12-f5488da2a27f/1400x1400_sc_sc-les-chef-fes-passent-a-table.jpg" />
       <googleplay:block>yes</googleplay:block>
     </item>
     </channel>
