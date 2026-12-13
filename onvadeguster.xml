@@ -8,10 +8,10 @@
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
     <language>fr</language>
     <copyright>Radio France</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 23:12:11 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:04:33 +0100</lastBuildDate>
     <generator>Radio France</generator>
     <image>
-      <url>https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1797113531405</url>
+      <url>https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1797163473113</url>
       <title>On va déguster</title>
       <link>https://www.radiofrance.fr</link>
     </image>
@@ -20,7 +20,7 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
       <itunes:category text="Food" />
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
-    <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1797113531405" />
+    <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg?1797163473113" />
     <itunes:owner>
       <itunes:email>podcast@radiofrance.com</itunes:email>
       <itunes:name>Radio France</itunes:name>
@@ -31,6 +31,30 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr?at_campaign=desc_podcast&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
     <podcastRF:originStation>1</podcastRF:originStation>
     <googleplay:block>yes</googleplay:block>
+    <item>
+      <title>Les gâteaux maison d'Alice Roca</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-13-decembre-2026-9894698</link>
+      <description>durée : 00:55:10  - On va déguster - par : François-Régis Gaudry - Les recettes d’une créatrice culinaire inspirée et engagée qui fait des étincelles au rayon tartes, cakes, brownies et autres gâteaux régionaux  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-13-decembre-2026-9894698?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
+      <author>podcast@radiofrance.com (Radio France)</author>
+      <category>Arts Food</category>
+      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/add6d975-7c13-475a-90a9-3264ab4e5a84/23135-13.12.2026-ITEMA_24790427-2026F15924S0347-NET_MFI_BF96F7DD-65C7-49F4-AFFF-31642F92DFF7-27-57a415e493a45d13a1d16510aa6ec3c7.m4a" length="52960000" type="audio/x-m4a" />
+      <guid isPermaLink="false">e23707a3-3a83-41a0-ac28-a68f82fc5fde</guid>
+      <pubDate>Sun, 13 Dec 2026 11:04:40 +0100</pubDate>
+      <podcastRF:magnetothequeID>2026F15924S0347</podcastRF:magnetothequeID>
+      <itunes:title>Les gâteaux maison d'Alice Roca</itunes:title>
+      <itunes:author>François-Régis Gaudry</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>les, gâteaux, maison, alice, roca</itunes:keywords>
+      <itunes:subtitle>Les gâteaux maison d'Alice Roca</itunes:subtitle>
+      <itunes:summary>durée : 00:55:10  - On va déguster - par : François-Régis Gaudry - Les recettes d’une créatrice culinaire inspirée et engagée qui fait des étincelles au rayon tartes, cakes, brownies et autres gâteaux régionaux  - équipe : Fabrice Rivaud, Lola Costantini 
+
+Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-13-decembre-2026-9894698?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
+      <itunes:duration>00:55:10</itunes:duration>
+      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
+      <googleplay:block>yes</googleplay:block>
+    </item>
     <item>
       <title>Le match de recettes  bon marché </title>
       <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-06-decembre-2026-6023800</link>
@@ -226,30 +250,6 @@ Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vou
 
 Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-18-octobre-2026-1259089?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
       <itunes:duration>00:57:12</itunes:duration>
-      <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
-      <googleplay:block>yes</googleplay:block>
-    </item>
-    <item>
-      <title>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</title>
-      <link>https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554</link>
-      <description>durée : 00:55:02  - On va déguster - par : François-Régis Gaudry - Chaque automne, Uzès devient le cœur battant de la gastronomie avec le festival Saveurs &amp; Savoirs. C'est  l’occasion de mettre à l’honneur les grandes signatures de la cuisine, mais aussi les talents locaux et leurs savoir-faire,   - équipe : Fabrice Rivaud, Lola Costantini 
-
-Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</description>
-      <author>podcast@radiofrance.com (Radio France)</author>
-      <category>Arts Food</category>
-      <enclosure url="https://proxycast.radiofrance.fr/0760f712-f39e-4aba-a3f2-891453f91f66/bc42377a-4654-4428-98df-1d16b748e580/b4fd80f4-ebb0-4284-85d4-a8b85816dd29/26847-11.10.2026-ITEMA_24707024-2026F15924S0284-NET_MFI_FCC5794E-1A04-49E7-B6CC-479F77AE94C8-27-8951d4c1289710a6e9ffede9721546f2.m4a" length="52832000" type="audio/x-m4a" />
-      <guid isPermaLink="false">3b1210bd-5926-42ae-b3ae-d2a24b387588</guid>
-      <pubDate>Sun, 11 Oct 2026 11:04:40 +0200</pubDate>
-      <podcastRF:magnetothequeID>2026F15924S0284</podcastRF:magnetothequeID>
-      <itunes:title>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</itunes:title>
-      <itunes:author>François-Régis Gaudry</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:keywords>on, va, déguster, en, direct, de, la, quatrième, édition, du, festival, saveurs, savoirs, uzès</itunes:keywords>
-      <itunes:subtitle>On Va Déguster, en direct de la quatrième édition du Festival Saveurs &amp; Savoirs à Uzès</itunes:subtitle>
-      <itunes:summary>durée : 00:55:02  - On va déguster - par : François-Régis Gaudry - Chaque automne, Uzès devient le cœur battant de la gastronomie avec le festival Saveurs &amp; Savoirs. C'est  l’occasion de mettre à l’honneur les grandes signatures de la cuisine, mais aussi les talents locaux et leurs savoir-faire,   - équipe : Fabrice Rivaud, Lola Costantini 
-
-Vous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur &lt;a href="https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-11-octobre-2026-1801554?at_campaign=desc_episode&amp;at_medium=lien_RSS"&gt;Radio France&lt;/a&gt;</itunes:summary>
-      <itunes:duration>00:55:02</itunes:duration>
       <itunes:image href="https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/e0e1af68-585b-4c39-b35b-f3a1160c2351/1400x1400_sc_on-va-deguster.jpg" />
       <googleplay:block>yes</googleplay:block>
     </item>
